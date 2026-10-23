@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+# personal test images/outputs (copyright unknown) - put your own demo files in examples/
+Images/
+/images.jpeg
+/images.svg
+/test2.svg
+/test_img.svg
