@@ -1,3 +1,5 @@
+<img width="797" height="1036" alt="image" src="https://github.com/user-attachments/assets/513da742-560d-43c8-82ed-962468b98d2a" />
+
 # 🎨 Paint Bot
 
 **Turn any image into a drawing, then watch Python draw it in MS Paint by itself, with a slightly shaky, human-looking hand.**
